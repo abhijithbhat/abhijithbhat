@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-![Profile views](https://komarev.com/ghpvc/?username=abhijithbhat&label=Profile+views&color=243b64&style=flat-square "Approximate views since the counter was added") &ensp; **[Portfolio](https://abhijith.runs-on.dev/)** · [View CV](https://abhijith.runs-on.dev/cv) · [LinkedIn](https://www.linkedin.com/in/abhijithmbhat/) · [LeetCode](https://leetcode.com/u/abhijith29/)
+![Profile views](https://komarev.com/ghpvc/?username=abhijithbhat&label=Profile+views&color=243b64&style=flat-square "Approximate profile views, including repeat visits") &ensp; **[Portfolio](https://abhijith.runs-on.dev/)** · [View CV](https://abhijith.runs-on.dev/cv) · [LinkedIn](https://www.linkedin.com/in/abhijithmbhat/) · [LeetCode](https://leetcode.com/u/abhijith29/)
 
 I’m an **AIML student at AJIET in Mangaluru**. I build AI applications in Python and mobile apps in Flutter. Through hackathons and machine learning competitions, I’ve worked with teammates on problems ranging from flaky software tests to matching business records across datasets.
 
