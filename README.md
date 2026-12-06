@@ -1,83 +1,28 @@
-<div align="center">
+[![Abhijith M Bhat — AI applications and machine learning](assets/profile-cover.webp)](https://abhijith.runs-on.dev/)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Abhijith+%F0%9F%91%8B;AI%2FML+Engineering+Student;Building+Multi-Agent+AI+Systems;Open+to+Internships+%F0%9F%9A%80" alt="Typing SVG" />
+**[Portfolio](https://abhijith.runs-on.dev/)** · [View CV](https://abhijith.runs-on.dev/cv) · [LinkedIn](https://www.linkedin.com/in/abhijithmbhat/) · [LeetCode](https://leetcode.com/u/abhijith29/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhijithmbhat)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhijithmbhat@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/abhijith29/)
-[![Open to Internships](https://img.shields.io/badge/Open%20to-Internships-brightgreen?style=for-the-badge)](mailto:abhijithmbhat@gmail.com)
+I’m an **AIML student at AJIET in Mangaluru**. I build AI applications in Python and compete in hackathons and machine learning challenges. I like giving people a way to check a model’s work, whether that’s the original clause behind an answer or a test they can run again.
 
-</div>
+## RegBrain
 
+I built RegBrain for people working through Reserve Bank of India circulars. Ask it a question and it retrieves the relevant passages, checks each claim against the wording and numbers, and cites the clauses it used.
 
----
+> On a benchmark of **38 regulatory questions**, RegBrain answered **29** and withheld **9** when its checks found too little support in the source documents.
 
-### 👋 About Me
+**[Try RegBrain](https://reg-brain.vercel.app/)** · [Source code](https://github.com/abhijithbhat/RegBrain) · [Evaluation results](https://github.com/abhijithbhat/RegBrain/blob/main/eval/comparison_table.md)
 
-I'm a third-year AI/ML engineering student at AJIET, Mangaluru (VTU), holding an 8.7 CGPA — and I'd rather ship a working multi-agent system than write another to-do list tutorial. Most of what I actually know, I learned by building it under a hackathon deadline: WhatsApp-based AI agents, RAG pipelines, AI-safety benchmarks, and a fair number of very late nights with **Team AlgoRythms**.
+## Selected projects
 
-I use Python and Flutter to build things fast, and I use AI/ML to work on the harder problem — getting systems to reason well and fail safely. Right now I'm trying to get better at both halves of that: making it work, and making it work *correctly*. The second one is the harder one.
+| Project | What I worked on |
+| --- | --- |
+| [**CoinFlip**](https://github.com/abhijithbhat/coinflip) | For the Nebius × NVIDIA hackathon, I built the sandbox that reruns flaky tests and checks whether a proposed fix holds up. [Live demo](https://coinflip-nvidia.onrender.com/) |
+| [**Amazon ML Challenge 2026**](https://github.com/abhijithbhat/amazon-ml-challenge-2026) | Our team matched business records across three datasets. Our submission covered **1.73 million** reference records and scored **0.708 macro F0.5**. |
+| [**Marginalia**](https://github.com/abhijithbhat/Marginalia) | I built a research agent that finds arXiv papers and shows how they connect to a reader’s own notes. [Watch the walkthrough](https://youtu.be/tn_5qqsvhok) |
+| [**ClauseIQ**](https://github.com/abhijithbhat/clauseiq) | A prototype for reviewing health insurance claim decisions alongside the exact policy clauses they refer to. [Try the prototype](https://app.clauseiq.workers.dev/) |
+| [**BuildCrew**](https://abhijith.runs-on.dev/rooms/apps) | My Flutter app for student teams. Teammates record who built what, attach evidence, and confirm each other’s contributions. |
 
-Off the keyboard: cricket (Kohli is the GOAT, this isn't up for debate), story-driven games, and action movies.
+## Competition highlights
 
-### 🔭 Currently
-
-- 🧠 Working through **NeetCode 150/250** topic by topic — past arrays, hashing, two pointers,sliding window and stacks on binary search now.
-- 📄 Reading one AI/ML paper a day (HuggingFace Daily Papers, arXiv, Semantic Scholar), mostly on multi-agent systems and anti-hallucination methods
-- 🤖 Building AI applications — RAG pipelines and multi-agent systems that actually reason, not just autocomplete
-- 📱 Building cross-platform apps in Flutter
-- 💼 **Looking for a remote or on-site internship** before I finish my 4th year — my inbox is open
-
-### 🛠️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=py,dart,flutter,c,fastapi,docker,firebase,git,github,figma" />
-
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG_Pipelines-333333?style=flat-square)
-![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-333333?style=flat-square)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-
-*IBM AI Fundamentals certified — Feb 2026*
-
-### 🚀 Featured Projects
-
-**🏦 RegBrain — Self-Verifying RAG for RBI Compliance**
-A retrieval-augmented Q&A system over Reserve Bank of India regulations that refuses to guess — every generated claim runs through a dual-gate verifier (lexical overlap + neural cross-encoder scoring) before it reaches the user, and abstains rather than hallucinate when the evidence is thin. Benchmarked against a naive RAG baseline: **0% hallucination rate vs 2.9%**, and 4.04 verified citations per answer vs 1.71.
-`Python` `FastAPI` `Qdrant` `Next.js` `Groq`
-[Live Demo](https://reg-brain.vercel.app) · [Code](https://github.com/abhijithbhat/RegBrain)
-
-**🏟️ AegisGrid 2026 — Incident-Fusion AI Copilot**
-An explainable decision-support copilot for stadium safety supervisors, built for Google's Hack2Skill PromptWars. Deterministic code owns the risk scoring and routing math; Gemini only interprets unstructured reports and flags contradictions — every recommendation stays human-approved and fully auditable. Backed by 107 automated tests at 93%+ coverage and a live Cloud Run deployment.
-`Next.js` `Firestore` `Cloud Run` `Gemini`
-[Live Demo](https://aegisgrid-2026-799660927467.us-central1.run.app) · [Code](https://github.com/abhijithbhat/aegisgrid-2026)
-
-**⚖️ FairHire Dharma — AI Bias Detection**
-Detects and explains bias in hiring algorithms, built for Google's Hack to Scale.
-`SHAP` `Fairlearn` `spaCy`
-[Code](https://github.com/abhijithbhat/fairhire-dharma)
-
-**🛡️ ContentGuard — AI Safety Benchmark**
-An OpenEnv environment that teaches AI agents that *which* mistake they make matters, not just whether they make one — asymmetric severity-weighted rewards, a prompt-injection resistance task, and a live multi-model leaderboard. Built for the Meta × HuggingFace OpenEnv Hackathon.
-`FastAPI` `Docker` `HuggingFace Spaces` `OpenEnv v1.0`
-[Live Demo](https://abhijithbhat-openenv-project.hf.space) · [Code](https://github.com/abhijithbhat/openenv-project)
-
-**Also shipped:** NEXUS (proactive WhatsApp AI agent, 15-node LangGraph state machine) · LEXIS-BHARAT (Bharat-native career-evidence graph, six-agent pipeline, for INDIA.RUNS 2026) · Anveshak-Sat (cross-modal satellite image retrieval, ISRO's BAH 2026) · Carbon GAIA (carbon-footprint assistant) · FlowLens Edge (adaptive traffic signals with YOLOv8n)
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=abhijithbhat&show_icons=true&theme=tokyonight&hide_border=true" width="49%" />
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=abhijithbhat&theme=tokyonight&hide_border=true&layout=compact" width="49%" />
-
-<img src="https://streak-stats.vercel.app/?user=abhijithbhat&theme=tokyonight&hide_border=true" width="70%" />
-</div>
-
----
-
-<div align="center">
-
-📫 **Let's talk** — [LinkedIn]([www.linkedin.com/in/abhijithmbhat](https://www.linkedin.com/in/abhijithmbhat/)) · [abhijithmbhat@gmail.com](mailto:abhijithmbhat@gmail.com)
-
-</div>
+- **PromptWars Virtual.** I placed in the **Top 50 for Challenge 4** with AegisGrid, my Smart Stadiums entry. [Certificate of merit](https://abhijith.runs-on.dev/certificates/promptwars.pdf)
+- **Hackatopia.** Our transaction fraud forecasting project earned our team a **Top 8 selection in FinTech** at the 24-hour event. [Event notes](https://abhijith.runs-on.dev/rooms/hackathons#hackatopia)
