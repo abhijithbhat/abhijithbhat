@@ -1,7 +1,7 @@
 <a href="https://abhijith.runs-on.dev/">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/abhijithbhat/abhijithbhat/main/assets/profile-cover-motion.webp">
-    <img src="assets/profile-cover.webp" alt="Abhijith M Bhat — AI applications and machine learning">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/abhijithbhat/abhijithbhat/main/assets/profile-cover-motion.webp?v=2">
+    <img src="assets/profile-cover.webp?v=2" alt="Abhijith — AI applications and machine learning">
   </picture>
 </a>
 
